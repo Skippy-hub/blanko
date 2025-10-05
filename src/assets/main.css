@@ -1,0 +1,32 @@
+@import './base.css';
+
+.container{
+  max-width: 80rem;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.link{
+  color: #FFF;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 150%;
+  text-decoration: none;
+  transition: color 0.3s ease 0s;
+}
+
+.link:hover{
+  color: #645b5b;                
+}
+
+.btn{
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  transition: transform 0.3s ease 0s;
+}
+
+.btn:active{
+  transform: scale(80%);
+}
