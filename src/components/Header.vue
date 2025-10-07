@@ -41,9 +41,9 @@
             <div :class="{active: isActive}" class="burger-menu">
                 <nav class="burger-menu__nav">
                     <ul class="burger-menu__nav-items">
-                        <li class="burger-menu__nav-items-item"><a class="header__right-nav-item-link link" href="#landing">Landing</a></li>
-                        <li class="burger-menu__nav-items-item"><a class="header__right-nav-item-link link" href="#">All pages</a></li>
-                        <li class="burger-menu__nav-items-item"><a class="header__right-nav-item-link link" href="#template">Template</a></li>
+                        <li class="burger-menu__nav-items-item"><a @click="activeBurger" class="header__right-nav-item-link link" href="#landing">Landing</a></li>
+                        <li class="burger-menu__nav-items-item"><a @click="activeBurger" class="header__right-nav-item-link link" href="#">All pages</a></li>
+                        <li class="burger-menu__nav-items-item"><a @click="activeBurger" class="header__right-nav-item-link link" href="#template">Template</a></li>
                         <li class="burger-menu__nav-items-mail"><a class="link" href="mailto:mail@blonco.com">mail@blanco.com</a></li>
                     </ul>
                 </nav>
