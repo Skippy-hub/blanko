@@ -31,7 +31,7 @@
   --color-border-hover: var(--vt-c-divider-light-1);
 
   --color-heading: var(--vt-c-text-light-1);
-  --color-text: var(--vt-c-text-light-1);
+  /* --color-text: var(--vt-c-text-light-1); */
 
   --section-gap: 160px;
 }
@@ -59,10 +59,10 @@
   font-weight: normal;
   scroll-behavior: smooth;
   font-family: Roboto, sans-serif;
-  color: #000;
 }
 
 body {
+  color: #000;
   min-height: 100vh;
   color: var(--color-text);
   background: var(--color-background);

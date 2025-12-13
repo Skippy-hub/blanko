@@ -23,10 +23,10 @@
                 <a class="header__left-mail link" href="mailto:mail@blonco.com">mail@blanco.com</a>
                 
                 <div @click="activeBurger" :class="{active: isActive}" class="burger">
-                <div class="line-up line"></div>
-                <div class="line-middle line"></div>
-                <div class="line-down line"></div>
-            </div>
+                    <div class="line-up line"></div>
+                    <div class="line-middle line"></div>
+                    <div class="line-down line"></div>
+                </div>
             </div>
             <div class="header__right">
                 <nav class="header__right-nav">
@@ -122,7 +122,7 @@
 
     .burger.active{
         .line-up{
-            transform: translateY(calc((1.18rem / 2) - (2px / 2))) rotate(45deg);
+            transform: translateY(calc(0.72rem - 1px)) rotate(45deg);
         }
 
         .line-middle{
@@ -130,7 +130,7 @@
         }
 
         .line-down{
-            transform: translateY(calc((1.18rem / -2) - (2px / -2))) rotate(-45deg);
+            transform: translateY(calc(-0.55rem + 1px)) rotate(-45deg);
         }
     }
 

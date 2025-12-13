@@ -1,41 +1,16 @@
-<script>
+<script setup>
     import {Navigation, Pagination} from 'swiper/modules';
     import { Swiper, SwiperSlide } from 'swiper/vue';
 
+    import { ref } from 'vue';
+    import img from '../assets/icons/druk.svg';
+    import DrukCard from './DrukCard.vue';
     import 'swiper/css';
     import 'swiper/css/navigation';
     import 'swiper/css/pagination';
 
-    // const swiper = new Swiper('.swiper',{
-    //     modules: [Navigation, Pagination],
-    //     pagination: {
-    //         el: 'swiper-pagination',
-    //         clickable: true,
-    //     }
-    // });
-
-    export default {
-        components: {
-            Swiper,
-            SwiperSlide,
-        },
-        setup() {
-            return {
-                modules: [Navigation, Pagination],
-                // navigation: {
-                //     nextEl: '.swiper-button-next',
-                //     prevEl: '.swiper-button-prev',
-                // }
-            };
-        },
-    };
-</script>
-
-<script setup>
-    import { ref } from 'vue';
-    import img from '../assets/icons/druk.svg';
-    import DrukCard from './DrukCard.vue';
-
+    const modules = [Navigation, Pagination];
+    
     const cards = ref([
         {
             id: 1,
